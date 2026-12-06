@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LucroKm</string>
+    <string name="accessibility_service_description">
+        Lê dados financeiros já visíveis na tela de chamada de corrida do próprio usuário
+        (valor, distância e destino) para calcular lucro líquido por km e alertar zonas
+        configuradas localmente. Não automatiza nem interage com outros aplicativos.
+    </string>
+    <string name="setup_title">Configuração</string>
+    <string name="setup_subtitle">Defina veículo, combustível e limite mínimo de lucro por km.</string>
+    <string name="phase1_ready">Fase 1 concluída — projeto pronto para as próximas etapas.</string>
+</resources>
